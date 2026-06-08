@@ -1,0 +1,35 @@
+@import "tailwindcss";
+#resume-pdf,
+#resume-pdf * {
+  color: #111827 !important;
+  border-color: #e5e7eb !important;
+}
+
+#resume-pdf {
+  background: #ffffff !important;
+}
+
+#resume-pdf .bg-white {
+  background: #ffffff !important;
+}
+
+#resume-pdf .text-black {
+  color: #000000 !important;
+}
+
+#resume-pdf .text-gray-500,
+#resume-pdf .text-gray-600 {
+  color: #4b5563 !important;
+}
+
+#resume-pdf .text-gray-400 {
+  color: #9ca3af !important;
+}
+
+#resume-pdf .bg-indigo-600 {
+  background: #4f46e5 !important;
+}
+
+#resume-pdf .text-white {
+  color: #ffffff !important;
+}
